@@ -20,14 +20,12 @@ const NavItem = ({ item, isExpanded, isActive }) => {
 			outline="none"
 			position="relative"
 			overflow="hidden"
-			bg={isActive ? "rgba(0, 255, 255, 0.1)" : "transparent"}
-			borderLeft={isActive ? "2px solid" : "2px solid transparent"}
-			borderColor={isActive ? "cyan.400" : "transparent"}
-			color={isActive ? "cyan.400" : "whiteAlpha.700"}
+			bg={isActive ? "rgba(255, 255, 255, 0.1)" : "transparent"}
+			color={isActive ? "white" : "rgba(255, 255, 255, 0.65)"}
 			title={!isExpanded ? item.name : undefined}
 			_hover={{
-				bg: "rgba(0, 255, 255, 0.05)",
-				color: "cyan.400",
+				bg: "rgba(255, 255, 255, 0.06)",
+				color: "white",
 				textDecoration: "none",
 			}}
 		>
@@ -42,7 +40,6 @@ const NavItem = ({ item, isExpanded, isActive }) => {
 					h="60%"
 					bg="cyan.400"
 					borderRadius="full"
-					boxShadow="0 0 10px rgba(0, 255, 255, 0.5)"
 				/>
 			)}
 
@@ -62,7 +59,7 @@ const NavItem = ({ item, isExpanded, isActive }) => {
 				transition="opacity 0.3s ease"
 				width={isExpanded ? "auto" : "0"}
 				color="inherit"
-				fontWeight={isActive ? "600" : "500"}
+				fontWeight={isActive ? "900" : "700"}
 				fontSize="sm"
 			>
 				{item.name}

@@ -1,0 +1,29 @@
+/* SBC-only additions to the Sabi Ride design (sr.css is generated; edit this file instead). */
+
+/* Hash links (menu "Staking", "Tokenomics"…) land below the fixed menu. */
+.sr section[id]{scroll-margin-top:90px}
+
+/* The wallet adapter's button inside the hero sits on one line with the dashboard button. */
+.sr .hero-actions .wallet-adapter-button{color:#fff}
+.sr .hero-actions .wallet-adapter-button:not([disabled]):hover{background:rgba(255,255,255,.1)}
+
+/* Resources page */
+.sr .res-body{display:grid;gap:64px;min-width:0}
+.sr .res-block .lede{margin:12px 0 22px}
+.sr .res-links{display:flex;flex-wrap:wrap;gap:10px}
+.sr .res-paper{display:grid;gap:18px}
+.sr .res-logo{height:46px;width:auto;padding:10px 14px;border-radius:12px;background:var(--navy);justify-self:start}
+.sr .res-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.sr .res-facts div{background:var(--paper);border-radius:18px;padding:16px 18px}
+.sr .res-facts small{display:block;color:var(--mute);font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.sr .res-facts b{display:block;font-family:var(--display);font-weight:800;font-size:22px;color:var(--navy);letter-spacing:-.02em;word-break:break-all}
+.sr .res-note{color:var(--mute);font-weight:700;margin-bottom:12px}
+.sr .res-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sr .res-milestone{justify-content:space-between}
+.sr .res-milestone small{display:block;color:var(--mute);font-weight:400;font-size:14px}
+.sr .legal-note{color:var(--mute);font-size:14.5px}
+@media (max-width:720px){.sr .res-facts,.sr .res-grid-2{grid-template-columns:1fr}}
+
+/* Icons inside buttons keep a fixed size; labels stay on one line. */
+.sr .btn svg{width:18px;height:18px;flex:none}
+.sr .res-links .btn{white-space:nowrap}
