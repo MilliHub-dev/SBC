@@ -11,11 +11,11 @@ import {
 import React, { useState } from "react";
 import { FaWallet, FaUser, FaRightFromBracket, FaCoins } from "react-icons/fa6";
 import { IoMenuSharp } from "react-icons/io5";
-import { HiOutlineSparkles } from "react-icons/hi2";
 import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
 import { useWeb3 } from "../../../hooks/useWeb3";
 import LoginModal from "../../../components/Login/LoginModal";
 import { useNavigate, Link as RouterLink } from "react-router-dom";
+import { walletButtonStyle } from "../../../components/Navbar/Navbar";
 
 const BalanceCard = ({ label, value, color = "cyan" }) => (
 	<Box
@@ -33,7 +33,7 @@ const BalanceCard = ({ label, value, color = "cyan" }) => (
 			fontSize="sm"
 			fontWeight="bold"
 			color={`${color}.400`}
-			fontFamily="'Space Grotesk', sans-serif"
+			fontFamily="heading"
 		>
 			{value}
 		</Text>
@@ -70,22 +70,12 @@ const DashboardNav = ({ onToggleSidebar }) => {
 				left={0}
 				right={0}
 				h="70px"
-				bg="rgba(10, 10, 15, 0.9)"
-				backdropFilter="blur(20px)"
-				borderBottom="1px solid rgba(0, 255, 255, 0.1)"
+				bg="rgba(3, 60, 89, 0.96)"
+				backdropFilter="saturate(1.4) blur(18px)"
+				borderBottom="1px solid rgba(255, 255, 255, 0.08)"
 				pl={{ base: 0, md: "80px" }}
 				zIndex={997}
 			>
-				{/* Animated bottom border */}
-				<Box
-					position="absolute"
-					bottom={0}
-					left={0}
-					right={0}
-					h="1px"
-					bg="linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.3), rgba(168, 85, 247, 0.3), transparent)"
-				/>
-
 				<Flex
 					h="full"
 					justify="space-between"
@@ -94,29 +84,7 @@ const DashboardNav = ({ onToggleSidebar }) => {
 				>
 					{/* Logo */}
 					<RouterLink to="/">
-						<Flex align="center" gap={2}>
-							<Box
-								w="36px"
-								h="36px"
-								borderRadius="xl"
-								bg="linear-gradient(135deg, #00FFFF 0%, #A855F7 100%)"
-								display="flex"
-								alignItems="center"
-								justifyContent="center"
-								className="pulse-glow"
-							>
-								<Icon as={HiOutlineSparkles} color="#0a0a0f" boxSize={4} />
-							</Box>
-							<Text
-								fontSize="lg"
-								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
-								className="text-gradient-cyber"
-								display={{ base: "none", sm: "block" }}
-							>
-								SabiCash
-							</Text>
-						</Flex>
+						<Image src="/sabi-cash-wordmark.png" alt="Sabi Cash home" h={{ base: "22px", md: "26px" }} w="auto" objectFit="contain" />
 					</RouterLink>
 
 					{/* Right side */}
@@ -141,17 +109,15 @@ const DashboardNav = ({ onToggleSidebar }) => {
 							<Button
 								onClick={handleLogout}
 								size="sm"
-								bg="rgba(239, 68, 68, 0.1)"
-								color="red.400"
-								border="1px solid"
-								borderColor="red.400"
-								borderRadius="xl"
-								px={4}
+								bg="transparent"
+								color="white"
+								border="1.5px solid rgba(255, 255, 255, 0.4)"
+								borderRadius="full"
+								h="40px"
+								px={5}
+								fontWeight="900"
 								leftIcon={<FaRightFromBracket />}
-								_hover={{
-									bg: "rgba(239, 68, 68, 0.2)",
-									boxShadow: "0 0 20px rgba(239, 68, 68, 0.3)",
-								}}
+								_hover={{ bg: "rgba(255, 255, 255, 0.08)", borderColor: "white" }}
 								transition="all 0.3s ease"
 								display={{ base: "none", md: "flex" }}
 							>
@@ -164,16 +130,14 @@ const DashboardNav = ({ onToggleSidebar }) => {
 							<Button
 								onClick={() => setOpenLoginModal(true)}
 								size="sm"
-								bg="linear-gradient(135deg, #00FFFF 0%, #A855F7 100%)"
-								color="#0a0a0f"
-								borderRadius="xl"
-								px={4}
-								fontWeight="600"
+								bg="white"
+								color="navy"
+								borderRadius="full"
+								h="40px"
+								px={5}
+								fontWeight="900"
 								leftIcon={<FaUser />}
-								_hover={{
-									transform: "translateY(-1px)",
-									boxShadow: "0 0 20px rgba(0, 255, 255, 0.4)",
-								}}
+								_hover={{ opacity: 0.9 }}
 								transition="all 0.3s ease"
 							>
 								<Text display={{ base: "none", md: "block" }}>Login</Text>
@@ -181,20 +145,7 @@ const DashboardNav = ({ onToggleSidebar }) => {
 						)}
 
 						{/* Wallet button */}
-						<WalletMultiButton
-							style={{
-								background: "rgba(15, 23, 42, 0.6)",
-								backdropFilter: "blur(12px)",
-								border: "1px solid rgba(255, 255, 255, 0.1)",
-								borderRadius: "10px",
-								padding: "6px 12px",
-								fontWeight: "600",
-								fontSize: "12px",
-								height: "auto",
-								color: "white",
-								transition: "all 0.3s ease",
-							}}
-						/>
+						<WalletMultiButton style={walletButtonStyle} />
 
 						{/* Mobile menu button */}
 						<Button
@@ -206,7 +157,7 @@ const DashboardNav = ({ onToggleSidebar }) => {
 							p={2}
 							minW="auto"
 							_hover={{
-								bg: "rgba(0, 255, 255, 0.1)",
+								bg: "rgba(103, 232, 249, 0.1)",
 							}}
 						>
 							<Icon as={IoMenuSharp} boxSize={6} />

@@ -1,172 +1,132 @@
 import React from "react";
-import { Box, Container, Grid, GridItem, Heading, Text, Flex, Badge, Button, Card, Image, Link } from "@chakra-ui/react";
+import PageHero from "../sabiride/PageHero.jsx";
+import { ArrowIcon, CheckIcon } from "../sabiride/Icons.jsx";
+import Footer from "../components/Footer/Footer";
+import "../sabiride/sr.css";
+import "../sabiride/sr-extra.css";
 
-const Section = ({ id, title, children }) => (
-  <Box id={id} mb={12}>
-    <Heading size="lg" color="white" mb={3} fontFamily="'Space Grotesk', sans-serif">
-      {title}
-    </Heading>
-    <Box className="glass" p={6} borderRadius="xl">{children}</Box>
-  </Box>
-);
+/* Same content as before, in the Sabi Ride design. */
+const DOC_LINKS = ["Getting Started", "API Reference", "Integration Guide"];
 
-const Stat = ({ label, value }) => (
-  <Box className="glass" px={4} py={3} borderRadius="xl" textAlign="center">
-    <Text fontSize="xs" color="whiteAlpha.600" textTransform="uppercase" letterSpacing="wider">
-      {label}
-    </Text>
-    <Text fontSize="lg" fontWeight="bold" color="cyan.400" fontFamily="'Space Grotesk', sans-serif">
-      {value}
-    </Text>
-  </Box>
-);
+const TOKEN_FACTS = [
+	{ label: "Ticker", value: "SBC" },
+	{ label: "Supply", value: "500,000,000,000" },
+	{ label: "Decimals", value: "6" },
+];
+
+const DISTRIBUTION = [
+	{ title: "Community Rewards", text: "Ongoing mining and task rewards" },
+	{ title: "Ecosystem Growth", text: "Partnerships and integrations" },
+	{ title: "Treasury", text: "Liquidity and reserves" },
+	{ title: "Team & Operations", text: "Vested allocation" },
+];
+
+const ROADMAP = [
+	{ title: "Token Distribution Start", text: "Commences January next year", status: "Scheduled", tone: "live" },
+	{ title: "Wallet Integrations", text: "Broader wallet support and listings", status: "Planned", tone: "soon" },
+	{ title: "DEX Listings", text: "Liquidity initiatives and routing", status: "Planned", tone: "soon" },
+];
+
+const TOC = [
+	{ id: "documentation", label: "Documentation" },
+	{ id: "whitepaper", label: "Whitepaper" },
+	{ id: "tokenomics", label: "Tokenomics" },
+	{ id: "roadmap", label: "Roadmap" },
+];
 
 const Resources = () => {
-  return (
-    <Container maxW="1200px" py={10}>
-      <Box mb={10}>
-        <Heading size="xl" color="white" fontFamily="'Space Grotesk', sans-serif">
-          Resources
-        </Heading>
-        <Text color="whiteAlpha.700" mt={2}>
-          Documentation, whitepaper, tokenomics and roadmap in one place.
-        </Text>
-      </Box>
+	return (
+		<>
+			<div className="sr">
+				<PageHero
+					compact
+					tone="night"
+					kicker="Resources"
+					title="Everything about $SBC."
+					lede="Documentation, whitepaper, tokenomics and roadmap in one place."
+				/>
 
-      <Grid templateColumns={{ base: "1fr", lg: "3fr 2fr" }} gap={8}>
-        <GridItem>
-          <Section id="documentation" title="Documentation">
-            <Text color="whiteAlpha.800" mb={4}>
-              Learn how Sabi Cash works, wallet setup, conversions, mining, and admin features. This guide helps developers and users interact safely on Solana.
-            </Text>
-            <Flex gap={3} wrap="wrap">
-              <Button as={Link} href="#" className="glass" borderRadius="xl">
-                Getting Started
-              </Button>
-              <Button as={Link} href="#" className="glass" borderRadius="xl">
-                API Reference
-              </Button>
-              <Button as={Link} href="#" className="glass" borderRadius="xl">
-                Integration Guide
-              </Button>
-            </Flex>
-          </Section>
+				<section className="section">
+					<div className="wrap legal">
+						<nav className="legal-toc" aria-label="On this page">
+							<b>On this page</b>
+							{TOC.map((t) => (
+								<a key={t.id} href={`#${t.id}`}>{t.label}</a>
+							))}
+						</nav>
 
-          <Section id="whitepaper" title="Whitepaper">
-            <Text color="whiteAlpha.800" mb={4}>
-              The Sabi Cash whitepaper outlines the mobility rewards vision, protocol design, token utility, and governance approach.
-            </Text>
-            <Card.Root className="glass" borderRadius="xl">
-              <Card.Body>
-                <Flex align="center" gap={4}>
-                  <Image src="/Sabi-Cash.png" alt="Sabi Cash" h="60px" w="auto" />
-                  <Box>
-                    <Text fontWeight="bold">Sabi Cash Whitepaper</Text>
-                    <Text color="whiteAlpha.700" fontSize="sm">PDF available on request; web version coming soon.</Text>
-                  </Box>
-                </Flex>
-              </Card.Body>
-              <Card.Footer>
-                <Button className="glass" borderRadius="xl">View Summary</Button>
-                <Button className="glass" borderRadius="xl" ml={3}>Download (Soon)</Button>
-              </Card.Footer>
-            </Card.Root>
-          </Section>
+						<div className="res-body">
+							<section id="documentation" className="res-block">
+								<h2 className="h2 h2-sm">Documentation</h2>
+								<p className="lede">
+									Learn how Sabi Cash works, wallet setup, conversions, mining, and admin features. This guide helps
+									developers and users interact safely on Solana.
+								</p>
+								<div className="res-links">
+									{DOC_LINKS.map((l) => (
+										<a key={l} href="#" className="btn btn-outline">{l} <ArrowIcon /></a>
+									))}
+								</div>
+							</section>
 
-          <Section id="tokenomics" title="Tokenomics">
-            <Text color="whiteAlpha.800" mb={6}>
-              Token supply, decimals, and distribution plan for Sabi Cash on Solana.
-            </Text>
-            <Grid templateColumns={{ base: "1fr", md: "repeat(3, 1fr)" }} gap={4} mb={6}>
-              <Stat label="Ticker" value="SBC" />
-              <Stat label="Supply" value="500,000,000,000" />
-              <Stat label="Decimals" value="6" />
-            </Grid>
-            <Box className="glass" p={5} borderRadius="xl">
-              <Text color="whiteAlpha.800" mb={2}>
-                Distribution (illustrative):
-              </Text>
-              <Grid templateColumns={{ base: "1fr", md: "repeat(2, 1fr)" }} gap={3}>
-                <Box className="glass" p={4} borderRadius="xl">
-                  <Text fontWeight="bold">Community Rewards</Text>
-                  <Text color="whiteAlpha.700" fontSize="sm">Ongoing mining and task rewards</Text>
-                </Box>
-                <Box className="glass" p={4} borderRadius="xl">
-                  <Text fontWeight="bold">Ecosystem Growth</Text>
-                  <Text color="whiteAlpha.700" fontSize="sm">Partnerships and integrations</Text>
-                </Box>
-                <Box className="glass" p={4} borderRadius="xl">
-                  <Text fontWeight="bold">Treasury</Text>
-                  <Text color="whiteAlpha.700" fontSize="sm">Liquidity and reserves</Text>
-                </Box>
-                <Box className="glass" p={4} borderRadius="xl">
-                  <Text fontWeight="bold">Team & Operations</Text>
-                  <Text color="whiteAlpha.700" fontSize="sm">Vested allocation</Text>
-                </Box>
-              </Grid>
-            </Box>
-          </Section>
+							<section id="whitepaper" className="res-block">
+								<h2 className="h2 h2-sm">Whitepaper</h2>
+								<p className="lede">
+									The Sabi Cash whitepaper outlines the mobility rewards vision, protocol design, token utility, and governance
+									approach.
+								</p>
+								<article className="more-card res-paper">
+									<img src="/sabi-cash-wordmark.png" alt="Sabi Cash" className="res-logo" />
+									<div>
+										<h3>Sabi Cash Whitepaper</h3>
+										<p>PDF available on request; web version coming soon.</p>
+									</div>
+									<div className="res-links">
+										<button type="button" className="btn btn-blue">View Summary</button>
+										<button type="button" className="btn btn-outline" disabled>Download (Soon)</button>
+									</div>
+								</article>
+							</section>
 
-          <Section id="roadmap" title="Roadmap">
-            <Text color="whiteAlpha.800" mb={6}>
-              Key milestones and token distribution timeline.
-            </Text>
-            <Grid templateColumns={{ base: "1fr" }} gap={4}>
-              <Box className="glass" p={4} borderRadius="xl">
-                <Flex justify="space-between" align="center">
-                  <Box>
-                    <Text fontWeight="bold">Token Distribution Start</Text>
-                    <Text color="whiteAlpha.700" fontSize="sm">Commences January next year</Text>
-                  </Box>
-                  <Badge colorPalette="cyan">Scheduled</Badge>
-                </Flex>
-              </Box>
-              <Box className="glass" p={4} borderRadius="xl">
-                <Flex justify="space-between" align="center">
-                  <Box>
-                    <Text fontWeight="bold">Wallet Integrations</Text>
-                    <Text color="whiteAlpha.700" fontSize="sm">Broader wallet support and listings</Text>
-                  </Box>
-                  <Badge colorPalette="purple">Planned</Badge>
-                </Flex>
-              </Box>
-              <Box className="glass" p={4} borderRadius="xl">
-                <Flex justify="space-between" align="center">
-                  <Box>
-                    <Text fontWeight="bold">DEX Listings</Text>
-                    <Text color="whiteAlpha.700" fontSize="sm">Liquidity initiatives and routing</Text>
-                  </Box>
-                  <Badge colorPalette="pink">Planned</Badge>
-                </Flex>
-              </Box>
-            </Grid>
-          </Section>
-        </GridItem>
+							<section id="tokenomics" className="res-block">
+								<h2 className="h2 h2-sm">Tokenomics</h2>
+								<p className="lede">Token supply, decimals, and distribution plan for Sabi Cash on Solana.</p>
+								<div className="res-facts">
+									{TOKEN_FACTS.map((f) => (
+										<div key={f.label}><small>{f.label}</small><b>{f.value}</b></div>
+									))}
+								</div>
+								<p className="res-note">Distribution (illustrative):</p>
+								<div className="value-grid res-grid-2">
+									{DISTRIBUTION.map((d) => (
+										<article className="value-card" key={d.title}>
+											<span className="icon-chip"><CheckIcon /></span>
+											<h3>{d.title}</h3>
+											<p>{d.text}</p>
+										</article>
+									))}
+								</div>
+							</section>
 
-        <GridItem>
-          <Box className="glass" p={6} borderRadius="xl">
-            <Heading size="md" color="white" mb={4} fontFamily="'Space Grotesk', sans-serif">
-              Quick Links
-            </Heading>
-            <Flex direction="column" gap={3}>
-              <Button as={Link} href="/resources#documentation" className="glass" borderRadius="xl">
-                Documentation
-              </Button>
-              <Button as={Link} href="/resources#whitepaper" className="glass" borderRadius="xl">
-                Whitepaper
-              </Button>
-              <Button as={Link} href="/resources#tokenomics" className="glass" borderRadius="xl">
-                Tokenomics
-              </Button>
-              <Button as={Link} href="/resources#roadmap" className="glass" borderRadius="xl">
-                Roadmap
-              </Button>
-            </Flex>
-          </Box>
-        </GridItem>
-      </Grid>
-    </Container>
-  );
+							<section id="roadmap" className="res-block">
+								<h2 className="h2 h2-sm">Roadmap</h2>
+								<p className="lede">Key milestones and token distribution timeline.</p>
+								<ul className="req-list">
+									{ROADMAP.map((r) => (
+										<li key={r.title} className="res-milestone">
+											<div><b>{r.title}</b><small>{r.text}</small></div>
+											<span className={`status status-${r.tone}`}>{r.status}</span>
+										</li>
+									))}
+								</ul>
+							</section>
+						</div>
+					</div>
+				</section>
+			</div>
+			<Footer />
+		</>
+	);
 };
 
 export default Resources;

@@ -10,7 +10,7 @@ const ErrorPage = () => {
   return (
     <Container maxW="800px" py={16}>
       <Box className="glass" p={8} borderRadius="xl" textAlign="center">
-        <Heading size="lg" color="white" mb={2} fontFamily="'Space Grotesk', sans-serif">
+        <Heading size="lg" color="white" mb={2} fontFamily="heading">
           {statusText}
         </Heading>
         {message && (

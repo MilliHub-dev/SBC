@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+/* Sabi Ride brand fonts (same as sabiride and sabi_ride_web). */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Lato:wght@400;700;900&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -6,58 +7,58 @@
 
 @layer base {
 	:root {
-		--background: 220 20% 4%;
+		--background: 201 94% 13%;
 		--foreground: 210 40% 98%;
-		--card: 220 20% 6%;
+		--card: 201 90% 18%;
 		--card-foreground: 210 40% 98%;
-		--popover: 220 20% 6%;
+		--popover: 201 90% 18%;
 		--popover-foreground: 210 40% 98%;
-		--primary: 170 100% 50%;
-		--primary-foreground: 220 20% 4%;
-		--secondary: 260 100% 65%;
+		--primary: 200 100% 40%;
+		--primary-foreground: 0 0% 100%;
+		--secondary: 187 92% 69%;
 		--secondary-foreground: 210 40% 98%;
-		--muted: 220 20% 12%;
-		--muted-foreground: 220 10% 55%;
-		--accent: 200 100% 50%;
+		--muted: 201 70% 22%;
+		--muted-foreground: 200 30% 75%;
+		--accent: 200 100% 40%;
 		--accent-foreground: 210 40% 98%;
 		--destructive: 0 84% 60%;
 		--destructive-foreground: 210 40% 98%;
-		--border: 220 20% 14%;
-		--input: 220 20% 14%;
-		--ring: 170 100% 50%;
+		--border: 201 50% 28%;
+		--input: 201 50% 28%;
+		--ring: 200 100% 40%;
 		--radius: 0.75rem;
 
-		/* Blockchain theme colors */
-		--cyber-cyan: #00FFFF;
-		--cyber-purple: #A855F7;
-		--cyber-blue: #3B82F6;
-		--cyber-green: #10B981;
-		--cyber-pink: #EC4899;
-		--glow-cyan: 0 0 20px rgba(0, 255, 255, 0.5);
-		--glow-purple: 0 0 20px rgba(168, 85, 247, 0.5);
-		--glow-blue: 0 0 20px rgba(59, 130, 246, 0.5);
+		/* Brand colours (Sabi Ride palette; the --cyber-* names are kept so existing classes still work) */
+		--cyber-cyan: #67E8F9;
+		--cyber-purple: #0088CD;
+		--cyber-blue: #0088CD;
+		--cyber-green: #22C55E;
+		--cyber-pink: #0088CD;
+		--glow-cyan: 0 0 20px rgba(103, 232, 249, 0.5);
+		--glow-purple: 0 0 20px rgba(0, 136, 205, 0.5);
+		--glow-blue: 0 0 20px rgba(0, 136, 205, 0.5);
 	}
 
 	.dark {
-		--background: 220 20% 4%;
+		--background: 201 94% 13%;
 		--foreground: 210 40% 98%;
-		--card: 220 20% 6%;
+		--card: 201 90% 18%;
 		--card-foreground: 210 40% 98%;
-		--popover: 220 20% 6%;
+		--popover: 201 90% 18%;
 		--popover-foreground: 210 40% 98%;
-		--primary: 170 100% 50%;
-		--primary-foreground: 220 20% 4%;
-		--secondary: 260 100% 65%;
+		--primary: 200 100% 40%;
+		--primary-foreground: 0 0% 100%;
+		--secondary: 187 92% 69%;
 		--secondary-foreground: 210 40% 98%;
-		--muted: 220 20% 12%;
-		--muted-foreground: 220 10% 55%;
-		--accent: 200 100% 50%;
+		--muted: 201 70% 22%;
+		--muted-foreground: 200 30% 75%;
+		--accent: 200 100% 40%;
 		--accent-foreground: 210 40% 98%;
 		--destructive: 0 84% 60%;
 		--destructive-foreground: 210 40% 98%;
-		--border: 220 20% 14%;
-		--input: 220 20% 14%;
-		--ring: 170 100% 50%;
+		--border: 201 50% 28%;
+		--input: 201 50% 28%;
+		--ring: 200 100% 40%;
 	}
 }
 
@@ -65,7 +66,7 @@
 button[data-testid="rk-connect-button"] {
 	width: inherit !important;
 	text-wrap: nowrap;
-	background: linear-gradient(135deg, #00FFFF 0%, #A855F7 100%) !important;
+	background: #0088CD !important;
 	border: none !important;
 }
 
@@ -80,8 +81,8 @@ button[data-testid="rk-connect-button"] {
 	}
 
 	body {
-		@apply bg-[#0a0a0f] text-white font-sans antialiased overflow-x-hidden;
-		font-family: "Inter", "Space Grotesk", sans-serif;
+		@apply bg-[#022C42] text-white font-sans antialiased overflow-x-hidden;
+		font-family: "Lato", system-ui, sans-serif;
 		line-height: 1.6;
 	}
 
@@ -91,16 +92,16 @@ button[data-testid="rk-connect-button"] {
 	}
 
 	::-webkit-scrollbar-track {
-		background: #0a0a0f;
+		background: #022C42;
 	}
 
 	::-webkit-scrollbar-thumb {
-		background: linear-gradient(180deg, #00FFFF, #A855F7);
+		background: linear-gradient(180deg, #67E8F9, #0088CD);
 		border-radius: 3px;
 	}
 
 	::-webkit-scrollbar-thumb:hover {
-		background: linear-gradient(180deg, #00FFFF, #EC4899);
+		background: linear-gradient(180deg, #67E8F9, #0088CD);
 	}
 
 	/* Improve media defaults */
@@ -142,13 +143,14 @@ button[data-testid="rk-connect-button"] {
 	h5,
 	h6 {
 		text-wrap: balance;
-		font-family: "Space Grotesk", "Inter", sans-serif;
+		font-family: "Bricolage Grotesque", "Lato", system-ui, sans-serif;
+		letter-spacing: -0.02em;
 	}
 
 	#root,
 	#__next {
 		@apply isolate min-h-screen;
-		background: #0a0a0f;
+		background: #022C42;
 		color: white;
 	}
 }
@@ -156,69 +158,62 @@ button[data-testid="rk-connect-button"] {
 /* Blockchain Grid Background */
 @layer utilities {
 	.blockchain-grid {
-		background-image:
-			linear-gradient(rgba(0, 255, 255, 0.03) 1px, transparent 1px),
-			linear-gradient(90deg, rgba(0, 255, 255, 0.03) 1px, transparent 1px);
-		background-size: 50px 50px;
+		background-image: none;
 	}
 
 	.blockchain-grid-dense {
-		background-image:
-			linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
-			linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
-		background-size: 25px 25px;
+		background-image: none;
 	}
 
 	/* Gradient backgrounds */
 	.gradient-cyber {
-		background: linear-gradient(135deg, #0a0a0f 0%, #0f172a 50%, #0a0a0f 100%);
+		background: linear-gradient(135deg, #022C42 0%, #033C59 50%, #022C42 100%);
 	}
 
 	.gradient-mesh {
 		background:
-			radial-gradient(at 40% 20%, rgba(0, 255, 255, 0.15) 0px, transparent 50%),
-			radial-gradient(at 80% 0%, rgba(168, 85, 247, 0.15) 0px, transparent 50%),
-			radial-gradient(at 0% 50%, rgba(59, 130, 246, 0.1) 0px, transparent 50%),
-			radial-gradient(at 80% 50%, rgba(236, 72, 153, 0.1) 0px, transparent 50%),
-			radial-gradient(at 0% 100%, rgba(16, 185, 129, 0.1) 0px, transparent 50%),
-			#0a0a0f;
+			radial-gradient(at 40% 20%, rgba(103, 232, 249, 0.15) 0px, transparent 50%),
+			radial-gradient(at 80% 0%, rgba(0, 136, 205, 0.15) 0px, transparent 50%),
+			radial-gradient(at 0% 50%, rgba(0, 136, 205, 0.1) 0px, transparent 50%),
+			radial-gradient(at 80% 50%, rgba(0, 136, 205, 0.1) 0px, transparent 50%),
+			radial-gradient(at 0% 100%, rgba(34, 197, 94, 0.1) 0px, transparent 50%),
+			#022C42;
 	}
 
 	.gradient-hero {
 		background:
-			radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 255, 255, 0.2) 0%, transparent 50%),
-			radial-gradient(ellipse 60% 40% at 80% 50%, rgba(168, 85, 247, 0.15) 0%, transparent 50%),
-			#0a0a0f;
+			radial-gradient(ellipse 80% 50% at 50% -20%, rgba(103, 232, 249, 0.2) 0%, transparent 50%),
+			radial-gradient(ellipse 60% 40% at 80% 50%, rgba(0, 136, 205, 0.15) 0%, transparent 50%),
+			#022C42;
 	}
 
 	.gradient-card {
-		background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(10, 10, 15, 0.9) 100%);
-		backdrop-filter: blur(10px);
+		background: rgba(255, 255, 255, 0.05);
+		border: 1px solid rgba(255, 255, 255, 0.1);
 	}
 
 	/* Glow effects */
 	.glow-cyan {
-		box-shadow: 0 0 20px rgba(0, 255, 255, 0.3), 0 0 40px rgba(0, 255, 255, 0.1);
+		box-shadow: 0 18px 40px -18px rgba(0, 136, 205, 0.55);
 	}
 
 	.glow-purple {
-		box-shadow: 0 0 20px rgba(168, 85, 247, 0.3), 0 0 40px rgba(168, 85, 247, 0.1);
+		box-shadow: 0 18px 40px -18px rgba(0, 136, 205, 0.55);
 	}
 
 	.glow-blue {
-		box-shadow: 0 0 20px rgba(59, 130, 246, 0.3), 0 0 40px rgba(59, 130, 246, 0.1);
+		box-shadow: 0 18px 40px -18px rgba(0, 136, 205, 0.55);
 	}
 
 	.glow-green {
-		box-shadow: 0 0 20px rgba(16, 185, 129, 0.3), 0 0 40px rgba(16, 185, 129, 0.1);
+		box-shadow: 0 18px 40px -18px rgba(34, 197, 94, 0.55);
 	}
 
 	/* Text gradients */
 	.text-gradient-cyber {
-		background: linear-gradient(135deg, #00FFFF 0%, #A855F7 50%, #EC4899 100%);
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-clip: text;
+		color: #67E8F9;
+		-webkit-text-fill-color: currentColor;
+		background: none;
 	}
 
 	.text-gradient-gold {
@@ -229,45 +224,37 @@ button[data-testid="rk-connect-button"] {
 	}
 
 	.text-gradient-blue {
-		background: linear-gradient(135deg, #3B82F6 0%, #00FFFF 100%);
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-clip: text;
+		color: #33A7E2;
+		-webkit-text-fill-color: currentColor;
+		background: none;
 	}
 
 	/* Border gradients */
 	.border-gradient-cyber {
-		border: 1px solid transparent;
-		background: linear-gradient(#0a0a0f, #0a0a0f) padding-box,
-			linear-gradient(135deg, #00FFFF, #A855F7, #EC4899) border-box;
+		border: 1px solid rgba(255, 255, 255, 0.14);
 	}
 
 	.border-gradient-cyan {
-		border: 1px solid transparent;
-		background: linear-gradient(#0a0a0f, #0a0a0f) padding-box,
-			linear-gradient(135deg, #00FFFF, #3B82F6) border-box;
+		border: 1px solid rgba(103, 232, 249, 0.35);
 	}
 
 	/* Glass effect */
 	.glass {
-		background: rgba(15, 23, 42, 0.6);
+		background: rgba(255, 255, 255, 0.05);
 		backdrop-filter: blur(12px);
 		border: 1px solid rgba(255, 255, 255, 0.1);
 	}
 
 	.glass-darker {
-		background: rgba(10, 10, 15, 0.8);
+		background: rgba(2, 44, 66, 0.85);
 		backdrop-filter: blur(16px);
-		border: 1px solid rgba(255, 255, 255, 0.05);
+		border: 1px solid rgba(255, 255, 255, 0.08);
 	}
 
 	/* Animated gradient border */
 	.animated-border {
 		position: relative;
-		background: linear-gradient(#0f172a, #0f172a) padding-box,
-			linear-gradient(var(--angle, 0deg), #00FFFF, #A855F7, #EC4899, #00FFFF) border-box;
-		border: 2px solid transparent;
-		animation: rotate-border 4s linear infinite;
+		border: 1.5px solid #0088CD;
 	}
 
 	@keyframes rotate-border {
@@ -284,15 +271,15 @@ button[data-testid="rk-connect-button"] {
 
 	/* Pulse animation */
 	.pulse-glow {
-		animation: pulse-glow 2s ease-in-out infinite;
+		animation: none;
 	}
 
 	@keyframes pulse-glow {
 		0%, 100% {
-			box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+			box-shadow: 0 0 20px rgba(103, 232, 249, 0.3);
 		}
 		50% {
-			box-shadow: 0 0 40px rgba(0, 255, 255, 0.6), 0 0 60px rgba(168, 85, 247, 0.3);
+			box-shadow: 0 0 40px rgba(103, 232, 249, 0.6), 0 0 60px rgba(0, 136, 205, 0.3);
 		}
 	}
 
@@ -333,55 +320,51 @@ button[data-testid="rk-connect-button"] {
 
 	/* Blockchain card */
 	.blockchain-card {
-		background: linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(10, 10, 15, 0.95) 100%);
-		border: 1px solid rgba(0, 255, 255, 0.1);
-		border-radius: 1rem;
-		backdrop-filter: blur(10px);
-		transition: all 0.3s ease;
+		background: rgba(255, 255, 255, 0.05);
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		border-radius: 22px;
+		transition: transform 0.3s cubic-bezier(.2,.8,.2,1), border-color 0.3s;
 	}
 
 	.blockchain-card:hover {
-		border-color: rgba(0, 255, 255, 0.3);
-		box-shadow: 0 0 30px rgba(0, 255, 255, 0.1), 0 20px 40px rgba(0, 0, 0, 0.3);
+		border-color: rgba(255, 255, 255, 0.22);
 		transform: translateY(-2px);
 	}
 
 	/* Neon button */
 	.btn-neon {
-		background: linear-gradient(135deg, #00FFFF 0%, #A855F7 100%);
-		color: #0a0a0f;
-		font-weight: 600;
-		padding: 0.75rem 1.5rem;
-		border-radius: 0.75rem;
-		transition: all 0.3s ease;
-		box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+		background: #0088CD;
+		color: #fff;
+		font-weight: 900;
+		padding: 0.8rem 1.6rem;
+		border-radius: 999px;
+		transition: opacity 0.2s, transform 0.3s cubic-bezier(.2,.8,.2,1);
 	}
 
 	.btn-neon:hover {
-		box-shadow: 0 0 30px rgba(0, 255, 255, 0.5), 0 0 60px rgba(168, 85, 247, 0.3);
-		transform: translateY(-2px);
+		opacity: 0.9;
 	}
 
 	.btn-neon-outline {
 		background: transparent;
-		color: #00FFFF;
-		font-weight: 600;
-		padding: 0.75rem 1.5rem;
-		border-radius: 0.75rem;
-		border: 2px solid #00FFFF;
-		transition: all 0.3s ease;
+		color: #fff;
+		font-weight: 900;
+		padding: 0.8rem 1.6rem;
+		border-radius: 999px;
+		border: 1.5px solid rgba(255, 255, 255, 0.55);
+		transition: background 0.2s, border-color 0.2s;
 	}
 
 	.btn-neon-outline:hover {
-		background: rgba(0, 255, 255, 0.1);
-		box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+		background: rgba(255, 255, 255, 0.08);
+		border-color: #fff;
 	}
 
 	/* Stat card */
 	.stat-card {
-		background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(10, 10, 15, 0.9) 100%);
-		border: 1px solid rgba(0, 255, 255, 0.1);
-		border-radius: 1rem;
+		background: rgba(255, 255, 255, 0.05);
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		border-radius: 22px;
 		padding: 1.5rem;
 		position: relative;
 		overflow: hidden;
@@ -391,17 +374,17 @@ button[data-testid="rk-connect-button"] {
 		content: '';
 		position: absolute;
 		top: 0;
-		left: 0;
-		right: 0;
-		height: 2px;
-		background: linear-gradient(90deg, transparent, #00FFFF, transparent);
+		left: 24px;
+		right: 24px;
+		height: 3px;
+		border-radius: 0 0 3px 3px;
+		background: #0088CD;
 	}
 
 	/* Data line animation */
 	.data-line {
-		height: 2px;
-		background: linear-gradient(90deg, transparent, #00FFFF, #A855F7, transparent);
-		animation: data-flow 3s linear infinite;
+		height: 1px;
+		background: rgba(255, 255, 255, 0.08);
 	}
 
 	@keyframes data-flow {
@@ -421,22 +404,20 @@ button[data-testid="rk-connect-button"] {
 	/* Token icon glow */
 	.token-icon {
 		border-radius: 50%;
-		box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
-		transition: all 0.3s ease;
+		transition: transform 0.3s ease;
 	}
 
 	.token-icon:hover {
-		box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
-		transform: scale(1.1);
+		transform: scale(1.06);
 	}
 
 	/* Network status indicator */
 	.network-online {
 		width: 8px;
 		height: 8px;
-		background: #10B981;
+		background: #22C55E;
 		border-radius: 50%;
-		box-shadow: 0 0 10px #10B981;
+		box-shadow: 0 0 10px #22C55E;
 		animation: pulse-online 2s infinite;
 	}
 
@@ -451,21 +432,21 @@ button[data-testid="rk-connect-button"] {
 
 	/* Mining animation */
 	.mining-pulse {
-		animation: mining-pulse 1.5s ease-in-out infinite;
+		animation: none;
 	}
 
 	@keyframes mining-pulse {
 		0%, 100% {
-			box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+			box-shadow: 0 0 20px rgba(103, 232, 249, 0.4);
 		}
 		50% {
-			box-shadow: 0 0 40px rgba(0, 255, 255, 0.8), 0 0 60px rgba(168, 85, 247, 0.4);
+			box-shadow: 0 0 40px rgba(103, 232, 249, 0.8), 0 0 60px rgba(0, 136, 205, 0.4);
 		}
 	}
 
 	/* Progress bar blockchain style */
 	.progress-blockchain {
-		background: rgba(15, 23, 42, 0.8);
+		background: rgba(3, 60, 89, 0.8);
 		border-radius: 9999px;
 		overflow: hidden;
 		height: 8px;
@@ -473,7 +454,7 @@ button[data-testid="rk-connect-button"] {
 
 	.progress-blockchain-fill {
 		height: 100%;
-		background: linear-gradient(90deg, #00FFFF, #A855F7);
+		background: #0088CD;
 		border-radius: 9999px;
 		transition: width 0.5s ease;
 	}
@@ -486,42 +467,42 @@ button[data-testid="rk-connect-button"] {
 	}
 
 	.table-blockchain th {
-		color: #00FFFF;
-		font-weight: 500;
+		color: rgba(255, 255, 255, 0.6);
+		font-weight: 700;
 		text-transform: uppercase;
 		font-size: 0.75rem;
-		letter-spacing: 0.05em;
+		letter-spacing: 0.06em;
 		padding: 1rem;
 		text-align: left;
 	}
 
 	.table-blockchain td {
-		background: rgba(15, 23, 42, 0.5);
+		background: rgba(3, 60, 89, 0.5);
 		padding: 1rem;
-		border-top: 1px solid rgba(0, 255, 255, 0.1);
-		border-bottom: 1px solid rgba(0, 255, 255, 0.1);
+		border-top: 1px solid rgba(103, 232, 249, 0.1);
+		border-bottom: 1px solid rgba(103, 232, 249, 0.1);
 	}
 
 	.table-blockchain tr td:first-child {
-		border-left: 1px solid rgba(0, 255, 255, 0.1);
+		border-left: 1px solid rgba(103, 232, 249, 0.1);
 		border-radius: 0.5rem 0 0 0.5rem;
 	}
 
 	.table-blockchain tr td:last-child {
-		border-right: 1px solid rgba(0, 255, 255, 0.1);
+		border-right: 1px solid rgba(103, 232, 249, 0.1);
 		border-radius: 0 0.5rem 0.5rem 0;
 	}
 }
 
 /* Selection styling */
 ::selection {
-	background: rgba(0, 255, 255, 0.3);
+	background: rgba(103, 232, 249, 0.3);
 	color: white;
 }
 
 /* Focus styling */
 :focus-visible {
-	outline: 2px solid #00FFFF;
+	outline: 2px solid #67E8F9;
 	outline-offset: 2px;
 }
 

@@ -120,11 +120,11 @@ const LoginModal = ({ openLoginModal, setOpenLoginModal }) => {
 				<Dialog.Positioner>
 					<Dialog.Content
 						mx={4}
-						bg="#0f172a"
+						bg="#033C59"
 						border="1px solid"
 						borderColor="cyan.800"
 						borderRadius="xl"
-						boxShadow="0 0 30px rgba(0, 255, 255, 0.1)"
+						boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 					>
 						<Dialog.Header borderBottom="1px solid" borderColor="whiteAlpha.100" pb={4}>
 							<Dialog.Title color="white" fontWeight="bold">
@@ -243,7 +243,7 @@ const LoginModal = ({ openLoginModal, setOpenLoginModal }) => {
 												color="white"
 												_placeholder={{ color: "whiteAlpha.500" }}
 												_hover={{ borderColor: "cyan.600" }}
-												_focus={{ borderColor: "cyan.500", boxShadow: "0 0 0 1px rgba(0, 255, 255, 0.3)" }}
+												_focus={{ borderColor: "cyan.500", boxShadow: "0 0 0 1px rgba(103, 232, 249, 0.3)" }}
 											/>
 										</Field.Root>
 										<Field.Root w="full">
@@ -262,18 +262,18 @@ const LoginModal = ({ openLoginModal, setOpenLoginModal }) => {
 												color="white"
 												_placeholder={{ color: "whiteAlpha.500" }}
 												_hover={{ borderColor: "cyan.600" }}
-												_focus={{ borderColor: "cyan.500", boxShadow: "0 0 0 1px rgba(0, 255, 255, 0.3)" }}
+												_focus={{ borderColor: "cyan.500", boxShadow: "0 0 0 1px rgba(103, 232, 249, 0.3)" }}
 											/>
 										</Field.Root>
 										<Button
 											type="submit"
-											bg="linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)"
+											bg="#0088CD"
 											color="white"
 											fontWeight="bold"
 											borderRadius="lg"
 											_hover={{
 												transform: "translateY(-1px)",
-												boxShadow: "0 0 20px rgba(0, 255, 255, 0.4)",
+												boxShadow: "0 14px 34px -14px rgba(0, 136, 205, 0.55)",
 											}}
 											_disabled={{
 												opacity: 0.5,

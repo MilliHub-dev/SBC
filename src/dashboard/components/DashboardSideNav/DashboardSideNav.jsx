@@ -29,14 +29,14 @@ const DashboardSideNav = ({ sidebarWidth, isExpanded, onToggleSidebar }) => {
 			left={0}
 			top={0}
 			bottom={0}
-			bg="rgba(10, 10, 15, 0.95)"
+			bg="#033C59"
 			backdropFilter="blur(20px)"
 			w={`${sidebarWidth}px`}
 			transform={{
 				base: `translateX(${isExpanded ? "0" : "-200px"})`,
 				md: "translateX(0)",
 			}}
-			borderRight="1px solid rgba(0, 255, 255, 0.1)"
+			borderRight="1px solid rgba(255, 255, 255, 0.08)"
 			transition="all 0.3s ease"
 			zIndex={1000}
 			overflowY="auto"
@@ -49,7 +49,7 @@ const DashboardSideNav = ({ sidebarWidth, isExpanded, onToggleSidebar }) => {
 				right={0}
 				bottom={0}
 				w="1px"
-				bg="linear-gradient(180deg, transparent, rgba(0, 255, 255, 0.3), rgba(168, 85, 247, 0.3), transparent)"
+				bg="transparent"
 			/>
 
 			<Flex
@@ -96,7 +96,7 @@ const DashboardSideNav = ({ sidebarWidth, isExpanded, onToggleSidebar }) => {
 							justifyContent="center"
 							transition="all 0.3s ease"
 							_hover={{
-								bg: "rgba(0, 255, 255, 0.1)",
+								bg: "rgba(103, 232, 249, 0.1)",
 							}}
 						>
 							<Icon as={IoMenuSharp} boxSize={5} />
@@ -130,7 +130,7 @@ const DashboardSideNav = ({ sidebarWidth, isExpanded, onToggleSidebar }) => {
 					<Box
 						mx={isExpanded ? 4 : 3}
 						h="1px"
-						bg="linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.2), transparent)"
+						bg="rgba(255, 255, 255, 0.08)"
 					/>
 
 					{/* Docs Link */}
@@ -151,7 +151,7 @@ const DashboardSideNav = ({ sidebarWidth, isExpanded, onToggleSidebar }) => {
 							transition="all 0.3s ease"
 							title={!isExpanded ? "Documentation" : undefined}
 							_hover={{
-								bg: "rgba(0, 255, 255, 0.1)",
+								bg: "rgba(103, 232, 249, 0.1)",
 								color: "cyan.400",
 								textDecoration: "none",
 							}}
@@ -178,7 +178,7 @@ const DashboardSideNav = ({ sidebarWidth, isExpanded, onToggleSidebar }) => {
 						transition="all 0.3s ease"
 						title={!isExpanded ? "Help & Support" : undefined}
 						_hover={{
-							bg: "rgba(0, 255, 255, 0.05)",
+							bg: "rgba(103, 232, 249, 0.05)",
 							color: "cyan.400",
 							textDecoration: "none",
 						}}
