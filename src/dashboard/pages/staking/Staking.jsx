@@ -151,9 +151,9 @@ const Staking = () => {
 	};
 
 	const planColors = {
-		0: { gradient: "linear-gradient(135deg, #10B981 0%, #059669 100%)", light: "green.400", bg: "rgba(16, 185, 129, 0.1)" },
-		1: { gradient: "linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)", light: "cyan.400", bg: "rgba(0, 255, 255, 0.1)" },
-		2: { gradient: "linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)", light: "purple.400", bg: "rgba(168, 85, 247, 0.1)" },
+		0: { gradient: "linear-gradient(135deg, #22C55E 0%, #059669 100%)", light: "green.400", bg: "rgba(34, 197, 94, 0.1)" },
+		1: { gradient: "#0088CD", light: "cyan.400", bg: "rgba(103, 232, 249, 0.1)" },
+		2: { gradient: "linear-gradient(135deg, #0088CD 0%, #005C8B 100%)", light: "purple.400", bg: "rgba(0, 136, 205, 0.1)" },
 	};
 
 	const planIcons = {
@@ -172,11 +172,11 @@ const Staking = () => {
 							w="50px"
 							h="50px"
 							borderRadius="xl"
-							bg="linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)"
+							bg="linear-gradient(135deg, #0088CD 0%, #005C8B 100%)"
 							display="flex"
 							alignItems="center"
 							justifyContent="center"
-							boxShadow="0 0 20px rgba(168, 85, 247, 0.3)"
+							boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 						>
 							<Icon as={FaCoins} color="white" boxSize={6} />
 						</Box>
@@ -184,7 +184,7 @@ const Staking = () => {
 							<Text
 								fontSize={{ base: "xl", md: "2xl" }}
 								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
+								fontFamily="heading"
 							>
 								Staking & Mining
 							</Text>
@@ -215,7 +215,7 @@ const Staking = () => {
 										<Text
 											fontSize="2xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											className="text-gradient-cyber"
 										>
 											{sabiBalance} SBC
@@ -225,7 +225,7 @@ const Staking = () => {
 										w="45px"
 										h="45px"
 										borderRadius="xl"
-										bg="rgba(0, 255, 255, 0.1)"
+										bg="rgba(103, 232, 249, 0.1)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
@@ -242,7 +242,7 @@ const Staking = () => {
 										<Text
 											fontSize="2xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											color={stakingData.currentPlan ? "purple.400" : "whiteAlpha.500"}
 										>
 											{stakingData.currentPlan ? stakingData.currentPlan.name : "None Active"}
@@ -252,7 +252,7 @@ const Staking = () => {
 										w="45px"
 										h="45px"
 										borderRadius="xl"
-										bg="rgba(168, 85, 247, 0.1)"
+										bg="rgba(0, 136, 205, 0.1)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
@@ -269,7 +269,7 @@ const Staking = () => {
 										<Text
 											fontSize="2xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											color="green.400"
 										>
 											{stakingData.earnedRewards} SBC
@@ -279,7 +279,7 @@ const Staking = () => {
 										w="45px"
 										h="45px"
 										borderRadius="xl"
-										bg="rgba(16, 185, 129, 0.1)"
+										bg="rgba(34, 197, 94, 0.1)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
@@ -324,7 +324,7 @@ const Staking = () => {
 												<Text
 													fontSize="xl"
 													fontWeight="bold"
-													fontFamily="'Space Grotesk', sans-serif"
+													fontFamily="heading"
 												>
 													Active Staking
 												</Text>
@@ -392,7 +392,7 @@ const Staking = () => {
 											<Text
 												fontSize="xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												color={planColors[stakingData.currentPlan.id]?.light || "cyan.400"}
 											>
 												{stakingData.stakedAmount} SBC
@@ -404,7 +404,7 @@ const Staking = () => {
 											<Text
 												fontSize="xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												color="green.400"
 											>
 												+{stakingData.currentPlan.dailyReward} SBC
@@ -416,7 +416,7 @@ const Staking = () => {
 											<Text
 												fontSize="xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 											>
 												{stakingData.currentPlan.duration} Days
 											</Text>
@@ -429,7 +429,7 @@ const Staking = () => {
 											<Text
 												fontSize="xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												color={stakingData.currentPlan.autoTrigger ? "green.400" : "yellow.400"}
 											>
 												{stakingData.currentPlan.id === 0
@@ -449,7 +449,7 @@ const Staking = () => {
 								<Text
 									fontSize="xl"
 									fontWeight="bold"
-									fontFamily="'Space Grotesk', sans-serif"
+									fontFamily="heading"
 								>
 									Available Plans
 								</Text>
@@ -533,7 +533,7 @@ const Staking = () => {
 														<Text
 															fontSize="lg"
 															fontWeight="bold"
-															fontFamily="'Space Grotesk', sans-serif"
+															fontFamily="heading"
 														>
 															{plan.name}
 														</Text>
@@ -548,7 +548,7 @@ const Staking = () => {
 													<Text
 														fontSize="3xl"
 														fontWeight="bold"
-														fontFamily="'Space Grotesk', sans-serif"
+														fontFamily="heading"
 														color={colors.light}
 													>
 														{plan.deposit === 0 ? "FREE" : `${plan.deposit} SBC`}
@@ -597,7 +597,7 @@ const Staking = () => {
 													<Text
 														fontSize="2xl"
 														fontWeight="bold"
-														fontFamily="'Space Grotesk', sans-serif"
+														fontFamily="heading"
 														className="text-gradient-cyber"
 													>
 														{plan.dailyReward * plan.duration} SBC
@@ -647,7 +647,7 @@ const Staking = () => {
 								left="-10%"
 								w="300px"
 								h="300px"
-								bg="radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, transparent 70%)"
+								bg="radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)"
 								filter="blur(60px)"
 								pointerEvents="none"
 							/>
@@ -658,7 +658,7 @@ const Staking = () => {
 									<Text
 										fontWeight="bold"
 										fontSize="lg"
-										fontFamily="'Space Grotesk', sans-serif"
+										fontFamily="heading"
 									>
 										How Staking Works
 									</Text>
