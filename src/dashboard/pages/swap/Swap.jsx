@@ -157,7 +157,7 @@ const Swap = () => {
 					h="auto"
 					display="flex"
 					alignItems="center"
-					_hover={{ bg: "rgba(0, 255, 255, 0.1)", borderColor: "cyan.400" }}
+					_hover={{ bg: "rgba(103, 232, 249, 0.1)", borderColor: "cyan.400" }}
 				>
 					<Flex align="center" gap={2}>
 						<Text fontSize="xl">{getTokenIcon(value)}</Text>
@@ -171,12 +171,12 @@ const Swap = () => {
 			<Portal>
 				<Menu.Positioner>
 					<Menu.Content
-						bg="rgba(15, 23, 42, 0.95)"
+						bg="rgba(3, 60, 89, 0.95)"
 						backdropFilter="blur(20px)"
-						border="1px solid rgba(0, 255, 255, 0.2)"
+						border="1px solid rgba(103, 232, 249, 0.2)"
 						borderRadius="xl"
 						p={2}
-						boxShadow="0 0 30px rgba(0, 255, 255, 0.1)"
+						boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 					>
 						{options
 							.filter(token => token.symbol !== excludeToken)
@@ -186,7 +186,7 @@ const Swap = () => {
 									value={token.symbol}
 									onClick={() => onChange(token.symbol)}
 									bg="transparent"
-									_hover={{ bg: "rgba(0, 255, 255, 0.1)" }}
+									_hover={{ bg: "rgba(103, 232, 249, 0.1)" }}
 									borderRadius="lg"
 									mb={1}
 									p={3}
@@ -220,11 +220,11 @@ const Swap = () => {
 							w="50px"
 							h="50px"
 							borderRadius="xl"
-							bg="linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)"
+							bg="#0088CD"
 							display="flex"
 							alignItems="center"
 							justifyContent="center"
-							boxShadow="0 0 20px rgba(0, 255, 255, 0.3)"
+							boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 						>
 							<Icon as={FaArrowRightArrowLeft} color="white" boxSize={6} />
 						</Box>
@@ -232,7 +232,7 @@ const Swap = () => {
 							<Text
 								fontSize={{ base: "xl", md: "2xl" }}
 								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
+								fontFamily="heading"
 							>
 								Swap
 							</Text>
@@ -245,7 +245,7 @@ const Swap = () => {
 						className="glass"
 						p={3}
 						borderRadius="xl"
-						_hover={{ bg: "rgba(0, 255, 255, 0.1)" }}
+						_hover={{ bg: "rgba(103, 232, 249, 0.1)" }}
 					>
 						<Icon as={FaGear} color="whiteAlpha.700" boxSize={5} />
 					</Button>
@@ -274,7 +274,7 @@ const Swap = () => {
 								right="-30%"
 								w="300px"
 								h="300px"
-								bg="radial-gradient(circle, rgba(0, 255, 255, 0.1) 0%, transparent 70%)"
+								bg="radial-gradient(circle, rgba(103, 232, 249, 0.1) 0%, transparent 70%)"
 								filter="blur(60px)"
 								pointerEvents="none"
 							/>
@@ -305,7 +305,7 @@ const Swap = () => {
 												h="auto"
 												p={1}
 												onClick={() => setFromAmount(getTokenBalance(fromToken))}
-												_hover={{ bg: "rgba(0, 255, 255, 0.1)" }}
+												_hover={{ bg: "rgba(103, 232, 249, 0.1)" }}
 											>
 												MAX
 											</Button>
@@ -319,7 +319,7 @@ const Swap = () => {
 											onChange={(e) => handleFromAmountChange(e.target.value)}
 											fontSize="3xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											bg="transparent"
 											border="none"
 											p={0}
@@ -341,7 +341,7 @@ const Swap = () => {
 								<Flex justify="center" position="relative" my={-2} zIndex={2}>
 									<Button
 										onClick={handleSwapTokens}
-										bg="linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)"
+										bg="#0088CD"
 										color="white"
 										rounded="full"
 										w="44px"
@@ -349,11 +349,11 @@ const Swap = () => {
 										minW="44px"
 										p={0}
 										border="4px solid"
-										borderColor="rgba(10, 10, 15, 1)"
-										boxShadow="0 0 20px rgba(0, 255, 255, 0.3)"
+										borderColor="rgba(2, 44, 66, 1)"
+										boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 										_hover={{
 											transform: "rotate(180deg)",
-											boxShadow: "0 0 30px rgba(0, 255, 255, 0.5)",
+											boxShadow: "0 14px 34px -14px rgba(0, 136, 205, 0.55)",
 										}}
 										transition="all 0.3s ease"
 									>
@@ -390,7 +390,7 @@ const Swap = () => {
 											<Text
 												fontSize="3xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												color={toAmount ? "white" : "whiteAlpha.300"}
 											>
 												{toAmount || "0.00"}
@@ -440,7 +440,7 @@ const Swap = () => {
 									onClick={handleSwap}
 									bg={!fromAmount || loadingQuote
 										? "whiteAlpha.200"
-										: "linear-gradient(135deg, #00FFFF 0%, #A855F7 100%)"}
+										: "#0088CD"}
 									color={!fromAmount || loadingQuote ? "whiteAlpha.500" : "white"}
 									size="lg"
 									w="full"
@@ -453,7 +453,7 @@ const Swap = () => {
 									isDisabled={!fromAmount || !toAmount || loadingQuote || !quote}
 									_hover={fromAmount && !loadingQuote ? {
 										transform: "translateY(-2px)",
-										boxShadow: "0 0 30px rgba(0, 255, 255, 0.4)",
+										boxShadow: "0 14px 34px -14px rgba(0, 136, 205, 0.55)",
 									} : {}}
 									_disabled={{
 										cursor: "not-allowed",

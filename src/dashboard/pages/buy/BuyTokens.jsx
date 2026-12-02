@@ -202,11 +202,11 @@ const BuyTokens = () => {
 							w="50px"
 							h="50px"
 							borderRadius="xl"
-							bg="linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)"
+							bg="#0088CD"
 							display="flex"
 							alignItems="center"
 							justifyContent="center"
-							boxShadow="0 0 20px rgba(0, 255, 255, 0.3)"
+							boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 						>
 							<Icon as={FaWallet} color="white" boxSize={6} />
 						</Box>
@@ -214,7 +214,7 @@ const BuyTokens = () => {
 							<Text
 								fontSize={{ base: "xl", md: "2xl" }}
 								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
+								fontFamily="heading"
 							>
 								Buy Sabi Cash
 							</Text>
@@ -264,7 +264,7 @@ const BuyTokens = () => {
 										<Text
 											fontSize="3xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											color="purple.400"
 										>
 											{solBalance}
@@ -296,7 +296,7 @@ const BuyTokens = () => {
 									right="-20%"
 									w="150px"
 									h="150px"
-									bg="radial-gradient(circle, rgba(0, 255, 255, 0.1) 0%, transparent 70%)"
+									bg="radial-gradient(circle, rgba(103, 232, 249, 0.1) 0%, transparent 70%)"
 									filter="blur(40px)"
 									pointerEvents="none"
 								/>
@@ -306,7 +306,7 @@ const BuyTokens = () => {
 										<Text
 											fontSize="3xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											className="text-gradient-cyber"
 										>
 											{sabiBalance}
@@ -321,7 +321,7 @@ const BuyTokens = () => {
 										w="50px"
 										h="50px"
 										borderRadius="xl"
-										bg="rgba(0, 255, 255, 0.1)"
+										bg="rgba(103, 232, 249, 0.1)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
@@ -337,7 +337,7 @@ const BuyTokens = () => {
 							<Box className="blockchain-card" p={5}>
 								<Flex align="center" gap={2} mb={4}>
 									<Icon as={FaChartLine} color="cyan.400" boxSize={5} />
-									<Text fontWeight="bold" fontFamily="'Space Grotesk', sans-serif">
+									<Text fontWeight="bold" fontFamily="heading">
 										Token Drop Status
 									</Text>
 								</Flex>
@@ -378,7 +378,7 @@ const BuyTokens = () => {
 								left="-20%"
 								w="300px"
 								h="300px"
-								bg="radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, transparent 70%)"
+								bg="radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)"
 								filter="blur(60px)"
 								pointerEvents="none"
 							/>
@@ -386,7 +386,7 @@ const BuyTokens = () => {
 							<Flex direction="column" gap={6} position="relative" zIndex={1}>
 								<Flex align="center" gap={2}>
 									<Icon as={FaWallet} color="cyan.400" boxSize={5} />
-									<Text fontWeight="bold" fontSize="lg" fontFamily="'Space Grotesk', sans-serif">
+									<Text fontWeight="bold" fontSize="lg" fontFamily="heading">
 										Purchase Tokens
 									</Text>
 								</Flex>
@@ -402,7 +402,7 @@ const BuyTokens = () => {
 												justifyContent="space-between"
 												py={6}
 												borderRadius="xl"
-												_hover={{ bg: "rgba(0, 255, 255, 0.05)" }}
+												_hover={{ bg: "rgba(103, 232, 249, 0.05)" }}
 											>
 												<Flex align="center" gap={3}>
 													<Text fontSize="xl">{paymentMethod === "sol" ? "◎" : "💎"}</Text>
@@ -421,18 +421,18 @@ const BuyTokens = () => {
 										<Portal>
 											<Menu.Positioner>
 												<Menu.Content
-													bg="rgba(15, 23, 42, 0.95)"
+													bg="rgba(3, 60, 89, 0.95)"
 													backdropFilter="blur(20px)"
-													border="1px solid rgba(0, 255, 255, 0.2)"
+													border="1px solid rgba(103, 232, 249, 0.2)"
 													borderRadius="xl"
 													p={2}
-													boxShadow="0 0 30px rgba(0, 255, 255, 0.1)"
+													boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 												>
 													<Menu.Item
 														value="sol"
 														onClick={() => setPaymentMethod("sol")}
 														bg="transparent"
-														_hover={{ bg: "rgba(0, 255, 255, 0.1)" }}
+														_hover={{ bg: "rgba(103, 232, 249, 0.1)" }}
 														borderRadius="lg"
 														p={3}
 														mb={1}
@@ -449,7 +449,7 @@ const BuyTokens = () => {
 														value="tokens"
 														onClick={() => setPaymentMethod("tokens")}
 														bg="transparent"
-														_hover={{ bg: "rgba(0, 255, 255, 0.1)" }}
+														_hover={{ bg: "rgba(103, 232, 249, 0.1)" }}
 														borderRadius="lg"
 														p={3}
 													>
@@ -485,7 +485,7 @@ const BuyTokens = () => {
 													h="auto"
 													p={1}
 													onClick={() => setAmount(solBalance)}
-													_hover={{ bg: "rgba(0, 255, 255, 0.1)" }}
+													_hover={{ bg: "rgba(103, 232, 249, 0.1)" }}
 												>
 													MAX
 												</Button>
@@ -500,7 +500,7 @@ const BuyTokens = () => {
 										onChange={(e) => setAmount(e.target.value)}
 										fontSize="2xl"
 										fontWeight="bold"
-										fontFamily="'Space Grotesk', sans-serif"
+										fontFamily="heading"
 										bg="transparent"
 										border="none"
 										p={0}
@@ -522,7 +522,7 @@ const BuyTokens = () => {
 									onClick={handleBuy}
 									bg={!amount || !userClaimEligibility?.canClaim
 										? "whiteAlpha.200"
-										: "linear-gradient(135deg, #00FFFF 0%, #A855F7 100%)"}
+										: "#0088CD"}
 									color={!amount || !userClaimEligibility?.canClaim ? "whiteAlpha.500" : "white"}
 									size="lg"
 									w="full"
@@ -536,7 +536,7 @@ const BuyTokens = () => {
 									leftIcon={<FaWallet />}
 									_hover={amount && userClaimEligibility?.canClaim ? {
 										transform: "translateY(-2px)",
-										boxShadow: "0 0 30px rgba(0, 255, 255, 0.4)",
+										boxShadow: "0 14px 34px -14px rgba(0, 136, 205, 0.55)",
 									} : {}}
 									_disabled={{
 										cursor: "not-allowed",
@@ -565,7 +565,7 @@ const BuyTokens = () => {
 								right="-10%"
 								w="200px"
 								h="200px"
-								bg="radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, transparent 70%)"
+								bg="radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)"
 								filter="blur(60px)"
 								pointerEvents="none"
 							/>
@@ -573,7 +573,7 @@ const BuyTokens = () => {
 							<Flex direction="column" gap={4} position="relative" zIndex={1}>
 								<Flex align="center" gap={2}>
 									<Icon as={HiOutlineSparkles} color="cyan.400" boxSize={5} />
-									<Text fontWeight="bold" fontSize="lg" fontFamily="'Space Grotesk', sans-serif">
+									<Text fontWeight="bold" fontSize="lg" fontFamily="heading">
 										Purchase Information
 									</Text>
 								</Flex>

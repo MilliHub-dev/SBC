@@ -26,10 +26,9 @@ const DashboardLayout = () => {
 
 	return (
 		<Box
-			bg="#0a0a0f"
+			bg="#022C42"
 			minH="100vh"
 			position="relative"
-			className="blockchain-grid"
 		>
 			{/* Background mesh gradient */}
 			<Box
@@ -47,7 +46,7 @@ const DashboardLayout = () => {
 					left="20%"
 					w="400px"
 					h="400px"
-					bg="radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, transparent 70%)"
+					bg="radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)"
 					filter="blur(80px)"
 				/>
 				<Box
@@ -56,7 +55,7 @@ const DashboardLayout = () => {
 					right="10%"
 					w="500px"
 					h="500px"
-					bg="radial-gradient(circle, rgba(168, 85, 247, 0.05) 0%, transparent 70%)"
+					bg="radial-gradient(circle, rgba(0, 136, 205, 0.05) 0%, transparent 70%)"
 					filter="blur(100px)"
 				/>
 				<Box
@@ -66,7 +65,7 @@ const DashboardLayout = () => {
 					transform="translate(-50%, -50%)"
 					w="600px"
 					h="600px"
-					bg="radial-gradient(circle, rgba(59, 130, 246, 0.03) 0%, transparent 70%)"
+					bg="radial-gradient(circle, rgba(0, 136, 205, 0.03) 0%, transparent 70%)"
 					filter="blur(100px)"
 				/>
 			</Box>

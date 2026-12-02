@@ -85,21 +85,21 @@ const Rewards = () => {
 		switch (category) {
 			case 'social':
 				return {
-					gradient: "linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)",
+					gradient: "#0088CD",
 					light: "cyan.400",
-					bg: "rgba(0, 255, 255, 0.1)"
+					bg: "rgba(103, 232, 249, 0.1)"
 				};
 			case 'referral':
 				return {
-					gradient: "linear-gradient(135deg, #10B981 0%, #059669 100%)",
+					gradient: "linear-gradient(135deg, #22C55E 0%, #059669 100%)",
 					light: "green.400",
-					bg: "rgba(16, 185, 129, 0.1)"
+					bg: "rgba(34, 197, 94, 0.1)"
 				};
 			case 'content':
 				return {
-					gradient: "linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)",
+					gradient: "linear-gradient(135deg, #0088CD 0%, #005C8B 100%)",
 					light: "purple.400",
-					bg: "rgba(168, 85, 247, 0.1)"
+					bg: "rgba(0, 136, 205, 0.1)"
 				};
 			default:
 				return {
@@ -139,11 +139,11 @@ const Rewards = () => {
 							w="50px"
 							h="50px"
 							borderRadius="xl"
-							bg="linear-gradient(135deg, #10B981 0%, #059669 100%)"
+							bg="linear-gradient(135deg, #22C55E 0%, #059669 100%)"
 							display="flex"
 							alignItems="center"
 							justifyContent="center"
-							boxShadow="0 0 20px rgba(16, 185, 129, 0.3)"
+							boxShadow="0 0 20px rgba(34, 197, 94, 0.3)"
 						>
 							<Icon as={FaGift} color="white" boxSize={6} />
 						</Box>
@@ -151,7 +151,7 @@ const Rewards = () => {
 							<Text
 								fontSize={{ base: "xl", md: "2xl" }}
 								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
+								fontFamily="heading"
 							>
 								Rewards & Tasks
 							</Text>
@@ -195,7 +195,7 @@ const Rewards = () => {
 											<Text
 												fontSize="2xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												color="cyan.400"
 											>
 												{userStats.completed_tasks} / {tasks.length}
@@ -205,7 +205,7 @@ const Rewards = () => {
 											w="45px"
 											h="45px"
 											borderRadius="xl"
-											bg="rgba(0, 255, 255, 0.1)"
+											bg="rgba(103, 232, 249, 0.1)"
 											display="flex"
 											alignItems="center"
 											justifyContent="center"
@@ -222,7 +222,7 @@ const Rewards = () => {
 											<Text
 												fontSize="2xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												className="text-gradient-cyber"
 											>
 												{Number(userStats.total_rewards_sabi).toFixed(2)} SBC
@@ -232,7 +232,7 @@ const Rewards = () => {
 											w="45px"
 											h="45px"
 											borderRadius="xl"
-											bg="rgba(16, 185, 129, 0.1)"
+											bg="rgba(34, 197, 94, 0.1)"
 											display="flex"
 											alignItems="center"
 											justifyContent="center"
@@ -249,7 +249,7 @@ const Rewards = () => {
 											<Text
 												fontSize="2xl"
 												fontWeight="bold"
-												fontFamily="'Space Grotesk', sans-serif"
+												fontFamily="heading"
 												color="purple.400"
 											>
 												{completionPercentage}%
@@ -259,7 +259,7 @@ const Rewards = () => {
 											w="45px"
 											h="45px"
 											borderRadius="xl"
-											bg="rgba(168, 85, 247, 0.1)"
+											bg="rgba(0, 136, 205, 0.1)"
 											display="flex"
 											alignItems="center"
 											justifyContent="center"
@@ -288,7 +288,7 @@ const Rewards = () => {
 									<Box
 										h="full"
 										w={`${completionPercentage}%`}
-										bg="linear-gradient(90deg, #00FFFF 0%, #A855F7 100%)"
+										bg="linear-gradient(90deg, #67E8F9 0%, #0088CD 100%)"
 										borderRadius="full"
 										transition="width 0.5s ease"
 									/>
@@ -302,7 +302,7 @@ const Rewards = () => {
 									<Text
 										fontSize="xl"
 										fontWeight="bold"
-										fontFamily="'Space Grotesk', sans-serif"
+										fontFamily="heading"
 									>
 										Available Tasks
 									</Text>
@@ -314,7 +314,7 @@ const Rewards = () => {
 											w="60px"
 											h="60px"
 											borderRadius="full"
-											bg="rgba(0, 255, 255, 0.1)"
+											bg="rgba(103, 232, 249, 0.1)"
 											display="flex"
 											alignItems="center"
 											justifyContent="center"
@@ -398,7 +398,7 @@ const Rewards = () => {
 																w="48px"
 																h="48px"
 																borderRadius="xl"
-																bg={isCompleted ? "rgba(16, 185, 129, 0.2)" : colors.bg}
+																bg={isCompleted ? "rgba(34, 197, 94, 0.2)" : colors.bg}
 																display="flex"
 																alignItems="center"
 																justifyContent="center"
@@ -414,7 +414,7 @@ const Rewards = () => {
 																<Text
 																	fontWeight="bold"
 																	fontSize="md"
-																	fontFamily="'Space Grotesk', sans-serif"
+																	fontFamily="heading"
 																	mb={1}
 																>
 																	{task.title}
@@ -432,7 +432,7 @@ const Rewards = () => {
 																	<Icon as={FaCoins} color={isCompleted ? "green.400" : "yellow.400"} boxSize={4} />
 																	<Text
 																		fontWeight="bold"
-																		fontFamily="'Space Grotesk', sans-serif"
+																		fontFamily="heading"
 																		color={isCompleted ? "green.400" : "yellow.400"}
 																	>
 																		{isCompleted ? "Earned" : "+"}{Number(task.rewardSabiCash).toFixed(0)} SBC
@@ -474,7 +474,7 @@ const Rewards = () => {
 									left="-10%"
 									w="300px"
 									h="300px"
-									bg="radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, transparent 70%)"
+									bg="radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)"
 									filter="blur(60px)"
 									pointerEvents="none"
 								/>
@@ -485,7 +485,7 @@ const Rewards = () => {
 										<Text
 											fontWeight="bold"
 											fontSize="lg"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 										>
 											How Rewards Work
 										</Text>
