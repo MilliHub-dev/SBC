@@ -9,11 +9,11 @@ const theme = extendTheme({
   colors: {
     // Cyber/Blockchain accent colors
     cyber: {
-      cyan: "#00FFFF",
-      purple: "#A855F7",
-      blue: "#3B82F6",
-      green: "#10B981",
-      pink: "#EC4899",
+      cyan: "#67E8F9",
+      purple: "#0088CD",
+      blue: "#0088CD",
+      green: "#22C55E",
+      pink: "#0088CD",
       orange: "#F97316",
       yellow: "#FBBF24",
     },
@@ -24,7 +24,7 @@ const theme = extendTheme({
       200: "#99FFFF",
       300: "#66FFFF",
       400: "#33FFFF",
-      500: "#00FFFF",
+      500: "#67E8F9",
       600: "#00CCCC",
       700: "#009999",
       800: "#006666",
@@ -40,8 +40,8 @@ const theme = extendTheme({
       500: "#64748b",
       600: "#475569",
       700: "#1e293b",
-      800: "#0f172a",
-      900: "#0a0a0f",
+      800: "#033C59",
+      900: "#022C42",
       950: "#020617",
     },
     // Dark backgrounds
@@ -55,7 +55,7 @@ const theme = extendTheme({
       600: "#080816",
       700: "#060612",
       800: "#04040e",
-      900: "#0a0a0f",
+      900: "#022C42",
     },
   },
   fonts: {
@@ -66,7 +66,7 @@ const theme = extendTheme({
   styles: {
     global: {
       body: {
-        bg: "#0a0a0f",
+        bg: "#022C42",
         color: "#f8fafc",
         lineHeight: "1.6",
       },
@@ -87,11 +87,11 @@ const theme = extendTheme({
       },
       variants: {
         cyber: {
-          bg: "linear-gradient(135deg, #00FFFF 0%, #A855F7 100%)",
-          color: "#0a0a0f",
+          bg: "linear-gradient(135deg, #67E8F9 0%, #0088CD 100%)",
+          color: "#022C42",
           _hover: {
             transform: "translateY(-2px)",
-            boxShadow: "0 0 30px rgba(0, 255, 255, 0.5), 0 0 60px rgba(168, 85, 247, 0.3)",
+            boxShadow: "0 0 30px rgba(103, 232, 249, 0.5), 0 0 60px rgba(0, 136, 205, 0.3)",
           },
           _active: {
             transform: "translateY(0)",
@@ -103,27 +103,27 @@ const theme = extendTheme({
           border: "2px solid",
           borderColor: "cyber.cyan",
           _hover: {
-            bg: "rgba(0, 255, 255, 0.1)",
-            boxShadow: "0 0 20px rgba(0, 255, 255, 0.3)",
+            bg: "rgba(103, 232, 249, 0.1)",
+            boxShadow: "0 0 20px rgba(103, 232, 249, 0.3)",
           },
         },
         glass: {
-          bg: "rgba(15, 23, 42, 0.6)",
+          bg: "rgba(3, 60, 89, 0.6)",
           backdropFilter: "blur(12px)",
           border: "1px solid rgba(255, 255, 255, 0.1)",
           color: "white",
           _hover: {
-            bg: "rgba(15, 23, 42, 0.8)",
-            borderColor: "rgba(0, 255, 255, 0.3)",
+            bg: "rgba(3, 60, 89, 0.8)",
+            borderColor: "rgba(103, 232, 249, 0.3)",
           },
         },
         solid: {
           bg: "brand.500",
-          color: "#0a0a0f",
+          color: "#022C42",
           _hover: {
             bg: "brand.400",
             transform: "translateY(-1px)",
-            boxShadow: "0 0 20px rgba(0, 255, 255, 0.3)",
+            boxShadow: "0 0 20px rgba(103, 232, 249, 0.3)",
           },
         },
         ghost: {
@@ -149,14 +149,14 @@ const theme = extendTheme({
     Card: {
       baseStyle: {
         container: {
-          bg: "linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(10, 10, 15, 0.95) 100%)",
+          bg: "linear-gradient(135deg, rgba(3, 60, 89, 0.9) 0%, rgba(2, 44, 66, 0.95) 100%)",
           borderRadius: "xl",
-          border: "1px solid rgba(0, 255, 255, 0.1)",
+          border: "1px solid rgba(103, 232, 249, 0.1)",
           backdropFilter: "blur(10px)",
           transition: "all 0.3s ease",
           _hover: {
-            borderColor: "rgba(0, 255, 255, 0.3)",
-            boxShadow: "0 0 30px rgba(0, 255, 255, 0.1), 0 20px 40px rgba(0, 0, 0, 0.3)",
+            borderColor: "rgba(103, 232, 249, 0.3)",
+            boxShadow: "0 0 30px rgba(103, 232, 249, 0.1), 0 20px 40px rgba(0, 0, 0, 0.3)",
             transform: "translateY(-2px)",
           },
         },
@@ -166,7 +166,7 @@ const theme = extendTheme({
       variants: {
         cyber: {
           field: {
-            bg: "rgba(15, 23, 42, 0.6)",
+            bg: "rgba(3, 60, 89, 0.6)",
             border: "1px solid",
             borderColor: "whiteAlpha.200",
             borderRadius: "xl",
@@ -179,7 +179,7 @@ const theme = extendTheme({
             },
             _focus: {
               borderColor: "cyber.cyan",
-              boxShadow: "0 0 0 1px #00FFFF",
+              boxShadow: "0 0 0 1px #67E8F9",
             },
           },
         },
@@ -204,9 +204,9 @@ const theme = extendTheme({
     Modal: {
       baseStyle: {
         dialog: {
-          bg: "linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(10, 10, 15, 0.98) 100%)",
+          bg: "linear-gradient(135deg, rgba(3, 60, 89, 0.95) 0%, rgba(2, 44, 66, 0.98) 100%)",
           backdropFilter: "blur(20px)",
-          border: "1px solid rgba(0, 255, 255, 0.1)",
+          border: "1px solid rgba(103, 232, 249, 0.1)",
           borderRadius: "2xl",
         },
         overlay: {
@@ -238,14 +238,14 @@ const theme = extendTheme({
     Badge: {
       variants: {
         cyber: {
-          bg: "rgba(0, 255, 255, 0.1)",
+          bg: "rgba(103, 232, 249, 0.1)",
           color: "cyber.cyan",
           border: "1px solid",
           borderColor: "cyber.cyan",
           borderRadius: "full",
         },
         success: {
-          bg: "rgba(16, 185, 129, 0.1)",
+          bg: "rgba(34, 197, 94, 0.1)",
           color: "cyber.green",
           border: "1px solid",
           borderColor: "cyber.green",
@@ -317,7 +317,7 @@ const theme = extendTheme({
           borderRadius: "full",
         },
         filledTrack: {
-          bg: "linear-gradient(90deg, #00FFFF, #A855F7)",
+          bg: "linear-gradient(90deg, #67E8F9, #0088CD)",
           borderRadius: "full",
         },
       },
@@ -325,13 +325,13 @@ const theme = extendTheme({
   },
   layerStyles: {
     glass: {
-      bg: "rgba(15, 23, 42, 0.6)",
+      bg: "rgba(3, 60, 89, 0.6)",
       backdropFilter: "blur(12px)",
       border: "1px solid rgba(255, 255, 255, 0.1)",
     },
     card: {
-      bg: "linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(10, 10, 15, 0.95) 100%)",
-      border: "1px solid rgba(0, 255, 255, 0.1)",
+      bg: "linear-gradient(135deg, rgba(3, 60, 89, 0.9) 0%, rgba(2, 44, 66, 0.95) 100%)",
+      border: "1px solid rgba(103, 232, 249, 0.1)",
       borderRadius: "xl",
       backdropFilter: "blur(10px)",
     },
@@ -343,7 +343,7 @@ const theme = extendTheme({
         inset: 0,
         borderRadius: "inherit",
         padding: "1px",
-        background: "linear-gradient(135deg, #00FFFF, #A855F7, #EC4899)",
+        background: "linear-gradient(135deg, #67E8F9, #0088CD, #0088CD)",
         mask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
         maskComposite: "exclude",
       },
@@ -355,15 +355,15 @@ const theme = extendTheme({
       bgClip: "text",
     },
     glow: {
-      textShadow: "0 0 20px rgba(0, 255, 255, 0.5)",
+      textShadow: "0 0 20px rgba(103, 232, 249, 0.5)",
     },
   },
   shadows: {
-    glowCyan: "0 0 20px rgba(0, 255, 255, 0.3), 0 0 40px rgba(0, 255, 255, 0.1)",
-    glowPurple: "0 0 20px rgba(168, 85, 247, 0.3), 0 0 40px rgba(168, 85, 247, 0.1)",
-    glowBlue: "0 0 20px rgba(59, 130, 246, 0.3), 0 0 40px rgba(59, 130, 246, 0.1)",
+    glowCyan: "0 0 20px rgba(103, 232, 249, 0.3), 0 0 40px rgba(103, 232, 249, 0.1)",
+    glowPurple: "0 0 20px rgba(0, 136, 205, 0.3), 0 0 40px rgba(0, 136, 205, 0.1)",
+    glowBlue: "0 0 20px rgba(0, 136, 205, 0.3), 0 0 40px rgba(0, 136, 205, 0.1)",
     card: "0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.5)",
-    cardHover: "0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 255, 255, 0.1)",
+    cardHover: "0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 30px rgba(103, 232, 249, 0.1)",
   },
 });
 
