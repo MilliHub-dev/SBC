@@ -49,10 +49,10 @@ const MiningPackage = ({
 	const totalEstimatedValue = packageData.estimatedValue * quantity;
 
 	const colorMap = {
-		cyan: { gradient: "linear-gradient(135deg, #00FFFF 0%, #0088CC 100%)", light: "cyan.400", bg: "rgba(0, 255, 255, 0.1)" },
-		purple: { gradient: "linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)", light: "purple.400", bg: "rgba(168, 85, 247, 0.1)" },
-		pink: { gradient: "linear-gradient(135deg, #EC4899 0%, #DB2777 100%)", light: "pink.400", bg: "rgba(236, 72, 153, 0.1)" },
-		green: { gradient: "linear-gradient(135deg, #10B981 0%, #059669 100%)", light: "green.400", bg: "rgba(16, 185, 129, 0.1)" },
+		cyan: { gradient: "#0088CD", light: "cyan.400", bg: "rgba(103, 232, 249, 0.1)" },
+		purple: { gradient: "linear-gradient(135deg, #0088CD 0%, #005C8B 100%)", light: "purple.400", bg: "rgba(0, 136, 205, 0.1)" },
+		pink: { gradient: "#0088CD", light: "pink.400", bg: "rgba(0, 136, 205, 0.1)" },
+		green: { gradient: "linear-gradient(135deg, #22C55E 0%, #059669 100%)", light: "green.400", bg: "rgba(34, 197, 94, 0.1)" },
 	};
 
 	const colors = colorMap[packageData.color] || colorMap.cyan;
@@ -121,7 +121,7 @@ const MiningPackage = ({
 							<Text
 								fontSize="lg"
 								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
+								fontFamily="heading"
 							>
 								{packageData.name}
 							</Text>
@@ -137,7 +137,7 @@ const MiningPackage = ({
 					<Text
 						fontSize="3xl"
 						fontWeight="bold"
-						fontFamily="'Space Grotesk', sans-serif"
+						fontFamily="heading"
 						className="text-gradient-cyber"
 					>
 						{totalPrice === 0 ? "FREE" : `${totalPrice} SBC`}
@@ -160,7 +160,7 @@ const MiningPackage = ({
 							fontSize="2xl"
 							fontWeight="bold"
 							color={colors.light}
-							fontFamily="'Space Grotesk', sans-serif"
+							fontFamily="heading"
 						>
 							{packageData.apr}%
 						</Text>
@@ -178,7 +178,7 @@ const MiningPackage = ({
 					<Text
 						fontSize="xl"
 						fontWeight="bold"
-						fontFamily="'Space Grotesk', sans-serif"
+						fontFamily="heading"
 						mb={2}
 					>
 						{totalEstimatedValue.toFixed(2)} SBC
@@ -201,7 +201,7 @@ const MiningPackage = ({
 					py={4}
 					h="auto"
 					color="whiteAlpha.700"
-					_hover={{ bg: "rgba(0, 255, 255, 0.05)" }}
+					_hover={{ bg: "rgba(103, 232, 249, 0.05)" }}
 				>
 					<Flex align="center" gap={2}>
 						<Icon as={FaBolt} color={colors.light} boxSize={4} />

@@ -3,18 +3,17 @@ import MobileNav from "../components/MobileNav/MobileNav";
 import React, { useState } from "react";
 import { Outlet } from "react-router-dom";
 import { Container } from "@chakra-ui/react";
-import { Box } from "lucide-react";
 
 const RootLayout = () => {
 	const [openNavbar, setIsOpenNavbar] = useState(false);
 	return (
 		<Container
-			bg={`blackAlpha.700`}
+			bg="deep"
 			fluid
+			p={0}
 			h={"100%"}
 			display={"flex"}
 			flexDirection={"column"}
-			// alignItems={"center"}
 			overflowX={"hidden"}
 		>
 			<MobileNav openNavbar={openNavbar} setIsOpenNavbar={setIsOpenNavbar} />
