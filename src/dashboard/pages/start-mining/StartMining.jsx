@@ -84,7 +84,7 @@ const StartMining = () => {
 						w="48px"
 						h="48px"
 						borderRadius="xl"
-						bg="linear-gradient(135deg, rgba(0, 255, 255, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%)"
+						bg="linear-gradient(135deg, rgba(103, 232, 249, 0.2) 0%, rgba(0, 136, 205, 0.2) 100%)"
 						display="flex"
 						alignItems="center"
 						justifyContent="center"
@@ -96,7 +96,7 @@ const StartMining = () => {
 						<Text
 							fontSize={{ base: "2xl", md: "3xl" }}
 							fontWeight="bold"
-							fontFamily="'Space Grotesk', sans-serif"
+							fontFamily="heading"
 						>
 							Start <Text as="span" className="text-gradient-cyber">Mining</Text>
 						</Text>
@@ -142,7 +142,7 @@ const StartMining = () => {
 			<Box className="blockchain-card" p={6} mb={6}>
 				<Flex align="center" gap={3} mb={4}>
 					<Badge
-						bg="rgba(0, 255, 255, 0.1)"
+						bg="rgba(103, 232, 249, 0.1)"
 						color="cyan.400"
 						px={3}
 						py={1}
@@ -156,7 +156,7 @@ const StartMining = () => {
 				<Text
 					fontSize="xl"
 					fontWeight="bold"
-					fontFamily="'Space Grotesk', sans-serif"
+					fontFamily="heading"
 					mb={2}
 				>
 					Choose Currency to Mine
@@ -173,8 +173,8 @@ const StartMining = () => {
 								key={item.crypto}
 								onClick={() => setSelectedCurrency(item.crypto)}
 								className={isSelected ? "" : "glass"}
-								bg={isSelected ? "linear-gradient(135deg, #00FFFF 0%, #A855F7 100%)" : "transparent"}
-								color={isSelected ? "#0a0a0f" : "white"}
+								bg={isSelected ? "#0088CD" : "transparent"}
+								color={isSelected ? "#022C42" : "white"}
 								border="1px solid"
 								borderColor={isSelected ? "transparent" : "whiteAlpha.200"}
 								borderRadius="xl"
@@ -190,8 +190,8 @@ const StartMining = () => {
 								_hover={{
 									transform: "translateY(-2px)",
 									boxShadow: isSelected
-										? "0 0 30px rgba(0, 255, 255, 0.4)"
-										: "0 0 20px rgba(0, 255, 255, 0.2)",
+										? "0 14px 34px -14px rgba(0, 136, 205, 0.55)"
+										: "0 14px 34px -14px rgba(0, 136, 205, 0.55)",
 								}}
 							>
 								<Image
@@ -230,7 +230,7 @@ const StartMining = () => {
 			<Box className="blockchain-card" p={6} mb={6}>
 				<Flex align="center" gap={3} mb={4}>
 					<Badge
-						bg="rgba(168, 85, 247, 0.1)"
+						bg="rgba(0, 136, 205, 0.1)"
 						color="purple.400"
 						px={3}
 						py={1}
@@ -244,7 +244,7 @@ const StartMining = () => {
 				<Text
 					fontSize="xl"
 					fontWeight="bold"
-					fontFamily="'Space Grotesk', sans-serif"
+					fontFamily="heading"
 					mb={2}
 				>
 					Select Mining Package
@@ -275,7 +275,7 @@ const StartMining = () => {
 						right="-10%"
 						w="200px"
 						h="200px"
-						bg="radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, transparent 70%)"
+						bg="radial-gradient(circle, rgba(34, 197, 94, 0.15) 0%, transparent 70%)"
 						filter="blur(40px)"
 						pointerEvents="none"
 					/>
@@ -285,7 +285,7 @@ const StartMining = () => {
 							w="50px"
 							h="50px"
 							borderRadius="xl"
-							bg="rgba(16, 185, 129, 0.1)"
+							bg="rgba(34, 197, 94, 0.1)"
 							display="flex"
 							alignItems="center"
 							justifyContent="center"

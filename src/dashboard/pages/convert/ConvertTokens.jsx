@@ -191,11 +191,11 @@ const ConvertTokens = () => {
 							w="50px"
 							h="50px"
 							borderRadius="xl"
-							bg="linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)"
+							bg="linear-gradient(135deg, #0088CD 0%, #005C8B 100%)"
 							display="flex"
 							alignItems="center"
 							justifyContent="center"
-							boxShadow="0 0 20px rgba(168, 85, 247, 0.3)"
+							boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 						>
 							<Icon as={FaRotate} color="white" boxSize={6} />
 						</Box>
@@ -203,7 +203,7 @@ const ConvertTokens = () => {
 							<Text
 								fontSize={{ base: "xl", md: "2xl" }}
 								fontWeight="bold"
-								fontFamily="'Space Grotesk', sans-serif"
+								fontFamily="heading"
 							>
 								Points to Tokens
 							</Text>
@@ -250,7 +250,7 @@ const ConvertTokens = () => {
 									right="-20%"
 									w="150px"
 									h="150px"
-									bg="radial-gradient(circle, rgba(168, 85, 247, 0.1) 0%, transparent 70%)"
+									bg="radial-gradient(circle, rgba(0, 136, 205, 0.1) 0%, transparent 70%)"
 									filter="blur(40px)"
 									pointerEvents="none"
 								/>
@@ -260,7 +260,7 @@ const ConvertTokens = () => {
 										<Text
 											fontSize="3xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											color="purple.400"
 										>
 											{userPoints.toLocaleString()}
@@ -273,7 +273,7 @@ const ConvertTokens = () => {
 										w="50px"
 										h="50px"
 										borderRadius="xl"
-										bg="rgba(168, 85, 247, 0.1)"
+										bg="rgba(0, 136, 205, 0.1)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
@@ -290,7 +290,7 @@ const ConvertTokens = () => {
 									right="-20%"
 									w="150px"
 									h="150px"
-									bg="radial-gradient(circle, rgba(0, 255, 255, 0.1) 0%, transparent 70%)"
+									bg="radial-gradient(circle, rgba(103, 232, 249, 0.1) 0%, transparent 70%)"
 									filter="blur(40px)"
 									pointerEvents="none"
 								/>
@@ -300,7 +300,7 @@ const ConvertTokens = () => {
 										<Text
 											fontSize="3xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											className="text-gradient-cyber"
 										>
 											{sabiBalance || '0.00'}
@@ -313,7 +313,7 @@ const ConvertTokens = () => {
 										w="50px"
 										h="50px"
 										borderRadius="xl"
-										bg="rgba(0, 255, 255, 0.1)"
+										bg="rgba(103, 232, 249, 0.1)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
@@ -332,7 +332,7 @@ const ConvertTokens = () => {
 								left="-20%"
 								w="300px"
 								h="300px"
-								bg="radial-gradient(circle, rgba(168, 85, 247, 0.05) 0%, transparent 70%)"
+								bg="radial-gradient(circle, rgba(0, 136, 205, 0.05) 0%, transparent 70%)"
 								filter="blur(60px)"
 								pointerEvents="none"
 							/>
@@ -340,7 +340,7 @@ const ConvertTokens = () => {
 							<Flex direction="column" gap={6} position="relative" zIndex={1}>
 								<Flex align="center" gap={2}>
 									<Icon as={FaArrowRightArrowLeft} color="purple.400" boxSize={5} />
-									<Text fontWeight="bold" fontSize="lg" fontFamily="'Space Grotesk', sans-serif">
+									<Text fontWeight="bold" fontSize="lg" fontFamily="heading">
 										Convert Points
 									</Text>
 								</Flex>
@@ -364,7 +364,7 @@ const ConvertTokens = () => {
 											onChange={(e) => setPointsToConvert(e.target.value)}
 											fontSize="2xl"
 											fontWeight="bold"
-											fontFamily="'Space Grotesk', sans-serif"
+											fontFamily="heading"
 											bg="transparent"
 											border="none"
 											p={0}
@@ -381,7 +381,7 @@ const ConvertTokens = () => {
 											color="purple.400"
 											onClick={handleConvertAll}
 											isDisabled={!canConvertPoints()}
-											_hover={{ bg: "rgba(168, 85, 247, 0.1)" }}
+											_hover={{ bg: "rgba(0, 136, 205, 0.1)" }}
 										>
 											MAX
 										</Button>
@@ -394,11 +394,11 @@ const ConvertTokens = () => {
 										w="40px"
 										h="40px"
 										borderRadius="full"
-										bg="linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)"
+										bg="linear-gradient(135deg, #0088CD 0%, #005C8B 100%)"
 										display="flex"
 										alignItems="center"
 										justifyContent="center"
-										boxShadow="0 0 20px rgba(168, 85, 247, 0.3)"
+										boxShadow="0 14px 34px -14px rgba(0, 136, 205, 0.55)"
 									>
 										<Icon as={FaArrowRight} color="white" boxSize={4} transform="rotate(90deg)" />
 									</Box>
@@ -416,7 +416,7 @@ const ConvertTokens = () => {
 									<Text
 										fontSize="2xl"
 										fontWeight="bold"
-										fontFamily="'Space Grotesk', sans-serif"
+										fontFamily="heading"
 										color={getConvertibleSabi() !== '0.00' ? "cyan.400" : "whiteAlpha.300"}
 									>
 										{getConvertibleSabi()} SBC
@@ -428,7 +428,7 @@ const ConvertTokens = () => {
 									<Flex justify="space-between" align="center">
 										<Text fontSize="sm" color="whiteAlpha.600">Conversion Rate</Text>
 										<Badge
-											bg="rgba(168, 85, 247, 0.1)"
+											bg="rgba(0, 136, 205, 0.1)"
 											color="purple.400"
 											px={3}
 											py={1}
@@ -450,12 +450,12 @@ const ConvertTokens = () => {
 										borderRadius="xl"
 										onClick={handleConvertAll}
 										isDisabled={!canConvertPoints()}
-										_hover={{ bg: "rgba(168, 85, 247, 0.1)", borderColor: "purple.400" }}
+										_hover={{ bg: "rgba(0, 136, 205, 0.1)", borderColor: "purple.400" }}
 									>
 										Convert All Points
 									</Button>
 									<Button
-										bg="linear-gradient(135deg, #A855F7 0%, #7C3AED 100%)"
+										bg="linear-gradient(135deg, #0088CD 0%, #005C8B 100%)"
 										color="white"
 										py={6}
 										h="auto"
@@ -473,7 +473,7 @@ const ConvertTokens = () => {
 										}
 										_hover={{
 											transform: "translateY(-2px)",
-											boxShadow: "0 0 30px rgba(168, 85, 247, 0.4)",
+											boxShadow: "0 14px 34px -14px rgba(0, 136, 205, 0.55)",
 										}}
 										_disabled={{
 											cursor: "not-allowed",
@@ -495,7 +495,7 @@ const ConvertTokens = () => {
 								right="-10%"
 								w="200px"
 								h="200px"
-								bg="radial-gradient(circle, rgba(0, 255, 255, 0.05) 0%, transparent 70%)"
+								bg="radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)"
 								filter="blur(60px)"
 								pointerEvents="none"
 							/>
@@ -503,7 +503,7 @@ const ConvertTokens = () => {
 							<Flex direction="column" gap={4} position="relative" zIndex={1}>
 								<Flex align="center" gap={2}>
 									<Icon as={HiOutlineSparkles} color="cyan.400" boxSize={5} />
-									<Text fontWeight="bold" fontSize="lg" fontFamily="'Space Grotesk', sans-serif">
+									<Text fontWeight="bold" fontSize="lg" fontFamily="heading">
 										How It Works
 									</Text>
 								</Flex>
