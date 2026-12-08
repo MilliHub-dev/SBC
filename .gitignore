@@ -25,7 +25,6 @@ dist-ssr
 # Core dumps
 core
 core.*
-.env
 server/.env
 creator.json
 server/creator.json
@@ -37,3 +36,4 @@ server/creator.json
 *.keystore
 
 token_info.md
+config.bat
